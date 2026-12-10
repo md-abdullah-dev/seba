@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#006A4E">
+<meta name="description" content="বাংলাদেশের ১০০টির বেশি গুরুত্বপূর্ণ সরকারি পোর্টালের অফিসিয়াল লিংক — NID, জন্ম নিবন্ধন, পাসপোর্ট, পর্চা, ট্যাক্স, চাকরি, স্বাস্থ্য ও জরুরি হেল্পলাইন, এক ঠিকানায়।">
+<link rel="manifest" href="assets/manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="সরকারি সেবা">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/icon-512.png">
+<title>সরকারি সেবা লিংক — সব সরকারি পোর্টাল এক ঠিকানায়</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#006A4E; --green-dark:#004d38; --green-light:#e6f4ef;
+    --red:#F42A41; --red-soft:#fff1f2;
+    --bg:#f4f7f5; --card:#ffffff; --card-border:#e2eae6;
+    --text:#12211b; --muted:#5b6f66; --chip:#eef3f1;
+    --shadow:0 10px 30px rgba(0,60,40,.12);
+    --amber-bg:#fff8e6; --amber-border:#f5d67a; --amber-text:#6b5200;
+    --gold:#ffb703;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0d1713; --card:#16241e; --card-border:#24382f;
+      --text:#eaf3ef; --muted:#9ab0a6; --chip:#1e332b;
+      --green-light:#17382c; --shadow:0 10px 30px rgba(0,0,0,.4);
+      --amber-bg:#2a2410; --amber-border:#6b5a1f; --amber-text:#f0d48a;
+      --red-soft:#2e171c;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;background:var(--bg);color:var(--text);padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:clip}
+  img,svg,video{max-width:100%}
+  a{color:inherit}
+  button,input{font-family:inherit}
+  button,select,summary,input:not([type="checkbox"]){min-height:2.25rem}
+  :focus-visible{outline:3px solid rgba(244,42,65,.55);outline-offset:2px;border-radius:8px}
+  mark{background:#ffe58a;color:#3d2e00;border-radius:3px;padding:0 1px}
+  @media (prefers-color-scheme: dark){mark{background:#6b5a1f;color:#ffe9a8}}
+
+  /* SCROLL PROGRESS */
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green),#22c07a,var(--red));z-index:60}
+
+  /* HERO */
+  .hero{background:linear-gradient(120deg,#003d2c 0%,#006A4E 38%,#00876a 62%,#00573f 100%);background-size:220% 220%;animation:heroShift 16s ease-in-out infinite;color:#fff;position:relative}
+  @keyframes heroShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+  .hero-decor{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .hero-decor::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff5c70,#F42A41 65%);opacity:.95;box-shadow:0 0 90px rgba(244,42,65,.45);animation:floaty 7s ease-in-out infinite}
+  .hero-decor::before{content:"";position:absolute;right:30px;top:110px;width:120px;height:120px;border-radius:50%;border:22px solid rgba(255,255,255,.09);animation:floaty 9s ease-in-out infinite reverse}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .hero-decor .dot-grid{position:absolute;left:-10px;bottom:-14px;width:220px;height:110px;background-image:radial-gradient(rgba(255,255,255,.22) 2px,transparent 2.5px);background-size:20px 20px;opacity:.5}
+  .hero-inner{max-width:1120px;margin:0 auto;padding:28px 18px 26px;position:relative;z-index:1}
+  .hero-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .flag{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+  .flag-dot{width:18px;height:18px;border-radius:50%;background:#F42A41;border:3px solid #006A4E;outline:2px solid rgba(255,255,255,.5);flex:none}
+  .hero h1{font-family:"Noto Sans Bengali",sans-serif;font-size:clamp(30px,6vw,52px);line-height:1.08;margin:18px 0 8px;font-weight:800;max-width:720px}
+  .hero h1 span{background:linear-gradient(92deg,#ffd166,#ffb703 55%,#ffe29a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+  .hero p.lead{margin:0;max-width:640px;color:rgba(255,255,255,.88);font-size:clamp(15px,2.5vw,18px);line-height:1.6}
+  .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .stat{background:#fff;color:#0a2e22;border-radius:14px;padding:10px 14px;min-width:118px;transition:transform .18s ease}
+  .stat:hover{transform:translateY(-2px)}
+  .stat b{display:block;font-size:22px;line-height:1;color:#006A4E;font-variant-numeric:tabular-nums}
+  .stat span{font-size:13px;color:#5b6f66;font-weight:600}
+  @media (prefers-color-scheme: dark){.stat{background:#eaf3ef}}
+
+  /* SEARCH */
+  .search-zone{position:relative;max-width:760px;margin-top:20px}
+  .search-wrap{background:#fff;border-radius:16px;padding:8px;display:flex;gap:8px;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+  @media (prefers-color-scheme: dark){.search-wrap{background:#f2f6f4}}
+  .search-wrap .s-icon{display:grid;place-items:center;padding-left:8px;font-size:18px}
+  .search-wrap input{flex:1;border:0;outline:0;font-size:17px;padding:10px 4px;color:#12211b;background:transparent;min-width:0}
+  .search-wrap .clear-btn{display:none;border:0;background:#eef3f1;color:#40544a;width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:16px;flex:none;align-self:center}
+  .search-wrap .clear-btn.show{display:grid;place-items:center}
+  .search-wrap .go-btn{border:0;background:var(--red);color:#fff;font-weight:700;padding:0 20px;border-radius:11px;cursor:pointer;font-size:16px;white-space:nowrap;transition:background .15s ease, transform .1s ease}
+  .search-wrap .go-btn:hover{background:#d81f33}
+  .search-wrap .go-btn:active{transform:scale(.97)}
+  .suggest{position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--card);color:var(--text);border:1px solid var(--card-border);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;overflow-y:auto;max-height:min(330px,60vh);display:none;z-index:30}
+  .suggest.show{display:block}
+  .suggest button{display:flex;width:100%;gap:10px;align-items:center;text-align:left;border:0;background:transparent;padding:11px 14px;cursor:pointer;font-size:15px;color:var(--text);border-bottom:1px solid var(--card-border)}
+  .suggest button:last-child{border-bottom:0}
+  .suggest button>span:nth-child(2){flex:1;min-width:0;line-height:1.4}
+  .suggest button:hover,.suggest button.active{background:var(--green-light)}
+  .suggest .s-cat{margin-left:auto;font-size:12px;color:var(--muted);flex:none;font-weight:600}
+  .kbd-hint{margin-top:8px;font-size:12.5px;color:rgba(255,255,255,.75)}
+  .kbd-hint kbd{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);border-radius:5px;padding:0 6px;font-family:inherit}
+  .quick{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;font-size:14px;align-items:center}
+  .quick span{opacity:.85}
+  .quick button{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:7px 13px;min-height:38px;cursor:pointer;font-weight:600;transition:background .15s ease}
+  .quick button:hover{background:rgba(255,255,255,.28)}
+
+  /* SPOTLIGHT */
+  .spotlight{max-width:1120px;margin:16px auto 0;padding:0 18px}
+  .spot-box{position:relative;border-radius:18px;padding:18px;color:#fff;overflow:hidden;background:linear-gradient(120deg,#7a1f2b,#b3232f 55%,#F42A41);box-shadow:var(--shadow)}
+  .spot-box::after{content:"";position:absolute;right:-40px;bottom:-70px;width:190px;height:190px;border-radius:50%;background:rgba(255,255,255,.12)}
+  .spot-label{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+  .spot-body{position:relative;z-index:1;min-height:86px}
+  .spot-item{display:none}
+  .spot-item.on{display:block;animation:spotIn .35s ease}
+  @keyframes spotIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .spot-item h3{margin:4px 0 4px;font-size:clamp(19px,3.4vw,25px);line-height:1.25}
+  .spot-item p{margin:0 0 12px;color:rgba(255,255,255,.88);font-size:14.5px;line-height:1.55;max-width:640px}
+  .spot-item a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#a11c28;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:14.5px}
+  .spot-nav{position:relative;z-index:1;display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .spot-nav .nav-btn{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;cursor:pointer;font-size:16px;display:grid;place-items:center}
+  .spot-nav .nav-btn:hover{background:rgba(255,255,255,.3)}
+  .dots{display:flex;gap:6px;margin-left:6px;flex-wrap:wrap}
+  .dots button{width:34px;height:34px;border:0;background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
+  .dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.45);transition:all .2s ease}
+  .dots button.on::before{width:22px;border-radius:99px;background:#fff}
+
+  /* HELPLINE */
+  .helpline{max-width:1120px;margin:16px auto 0;padding:0 18px}
+  .helpline-box{background:var(--card);border:1px solid var(--card-border);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+  .helpline-head h2{margin:0;font-size:19px}
+  .helpline-head p{margin:2px 0 12px;color:var(--muted);font-size:14px}
+  .help-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .help-item{border-radius:14px;padding:12px 10px;text-align:center;text-decoration:none;border:1px solid var(--card-border);background:var(--bg);transition:transform .15s ease, box-shadow .15s ease}
+  .help-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .help-item:active{transform:scale(.98)}
+  .help-item b{display:block;font-size:22px;letter-spacing:.03em;color:var(--green)}
+  .help-item span{font-size:12.5px;color:var(--muted);line-height:1.35;display:block;margin-top:2px}
+  .help-item.emergency{background:var(--red);border-color:var(--red);color:#fff}
+  .help-item.emergency b,.help-item.emergency span{color:#fff}
+
+  /* TOOLBAR */
+  .toolbar{background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--card-border);margin-top:18px}
+  .toolbar-inner{max-width:1120px;margin:0 auto;padding:12px 18px 10px}
+  .cats{display:flex;gap:8px;flex-wrap:wrap}
+  .cat-btn{border:1px solid var(--card-border);background:var(--card);color:var(--text);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14.5px;cursor:pointer;display:inline-flex;gap:7px;align-items:center;transition:all .15s ease}
+  .cat-btn .n{font-size:12px;background:var(--chip);border-radius:99px;padding:1px 7px;font-weight:700}
+  .cat-btn:hover{border-color:var(--green);color:var(--green)}
+  .cat-btn.active{background:var(--green);color:#fff;border-color:var(--green)}
+  .cat-btn.active .n{background:rgba(255,255,255,.25)}
+  .tools-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  .tool-btn{border:1px solid var(--card-border);background:var(--card);color:var(--text);border-radius:10px;padding:7px 12px;font-weight:600;font-size:13.5px;cursor:pointer;display:inline-flex;gap:6px;align-items:center;min-height:44px;transition:all .15s ease}
+  .tool-btn:hover{border-color:var(--green)}
+  .tool-btn.on{background:var(--green);color:#fff;border-color:var(--green)}
+  .tool-btn .fav-n{background:var(--red);color:#fff;border-radius:99px;font-size:11.5px;padding:0 7px;font-weight:700}
+  .result-line{margin-left:auto;font-size:14px;color:var(--muted)}
+  .result-line b{color:var(--text)}
+
+  /* MAIN + CARDS */
+  main{max-width:1120px;margin:0 auto;padding:8px 18px 10px}
+  .section{margin-top:28px}
+  .section-head{display:flex;align-items:flex-start;gap:12px;margin-bottom:14px}
+  .sec-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;color:#fff;font-size:20px;box-shadow:0 6px 14px rgba(0,0,0,.15)}
+  .section-head h2{margin:0;font-size:22px;line-height:1.2}
+  .section-head p{margin:3px 0 0;color:var(--muted);font-size:14.5px;line-height:1.5}
+  .section-head .count{margin-left:auto;flex:none;background:var(--chip);border:1px solid var(--card-border);padding:6px 10px;border-radius:999px;font-size:13px;font-weight:700}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .grid.list{grid-template-columns:1fr}
+  .card{position:relative;background:var(--card);border:1px solid var(--card-border);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px;overflow:hidden;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--acc,var(--green));transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:color-mix(in srgb, var(--acc,var(--green)) 45%, var(--card-border));background:color-mix(in srgb, var(--acc,var(--green)) 4%, var(--card))}
+  .card:hover::before{transform:scaleX(1)}
+  .card-cat{display:inline-flex;align-items:center;gap:5px;align-self:flex-start;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid;margin-bottom:2px}
+  .cat-btn .c-ic{font-size:14px;line-height:1}
+  .card-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .card h3{margin:0;font-size:17px;line-height:1.35;font-weight:700}
+  .card h3 a{text-decoration:none}
+  .card h3 a:hover{color:var(--acc,var(--green));text-decoration:underline;text-underline-offset:3px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+  .domain{font-size:13px;font-weight:600;color:var(--green);word-break:break-all;display:flex;align-items:center;gap:6px}
+  .domain::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c07a;flex:none}
+  .badge{display:inline-flex;align-self:flex-start;font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--red-soft);color:#c81e33;border:1px solid #ffd3d9}
+  @media (prefers-color-scheme: dark){.badge{color:#ff8a96;border-color:#5a2a32}}
+  .badge-tag{background:#fef3c7;color:#92400e;border-color:#fde68a}
+  @media (prefers-color-scheme: dark){.badge-tag{background:#3a2c07;color:#fcd34d;border-color:#6b5510}}
+  .card-actions{margin-top:auto;padding-top:6px;display:flex;gap:8px;align-items:center;border-top:1px dashed var(--card-border)}
+  .open-btn{flex:1;display:inline-flex;justify-content:center;align-items:center;gap:7px;background:var(--green-light);color:var(--green);font-weight:700;text-decoration:none;border-radius:10px;padding:9px 10px;font-size:14.5px;min-height:44px;transition:background .15s ease,color .15s ease}
+  .open-btn:hover{background:var(--green);color:#fff}
+  .open-btn .arr{transition:transform .15s ease}
+  .open-btn:hover .arr{transform:translate(2px,-2px)}
+  .icon-btn{width:40px;height:40px;flex:none;border-radius:10px;border:1px solid var(--card-border);background:var(--card);cursor:pointer;font-size:16px;display:grid;place-items:center;color:var(--muted);transition:all .15s ease}
+  .icon-btn:hover{border-color:var(--green);color:var(--green);transform:translateY(-1px)}
+  .icon-btn.faved{color:#e0245e;border-color:#f3b8c6;background:var(--red-soft)}
+  .grid.list .card{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .grid.list .card .card-main{flex:1;min-width:220px}
+  .grid.list .card-actions{border-top:0;margin-top:0;padding-top:0}
+
+  .empty{display:none;text-align:center;padding:38px 16px;background:var(--card);border:1px dashed var(--card-border);border-radius:16px;margin:22px auto 0;max-width:1120px;width:calc(100% - 36px)}
+  .empty.show{display:block}
+  .empty .big{font-size:38px}
+  .empty h3{margin:8px 0 6px}
+  .empty p{color:var(--muted);margin:0 0 14px}
+  .empty button{border:0;background:var(--green);color:#fff;font-weight:700;border-radius:10px;padding:10px 18px;min-height:44px;cursor:pointer}
+
+  /* SAFETY + FOOTER */
+  .safety{max-width:1120px;margin:28px auto 0;padding:0 18px}
+  .safety-box{background:var(--amber-bg);border:1px solid var(--amber-border);color:var(--amber-text);border-radius:16px;padding:16px 18px;display:flex;gap:12px}
+  .safety-box h3{margin:0 0 4px;font-size:16px}
+  .safety-box p{margin:0;font-size:14.5px;line-height:1.6}
+  footer{max-width:1120px;margin:0 auto;padding:22px 18px 34px;color:var(--muted);font-size:14px;line-height:1.7}
+  footer strong{color:var(--text)}
+
+  /* CONTACT CARD (footer) */
+  .contact-card{background:var(--card);border:1px solid var(--card-border);border-radius:20px;box-shadow:var(--shadow);padding:22px;display:flex;align-items:center;gap:20px;margin-bottom:20px;position:relative;overflow:hidden}
+  .contact-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--green),#22c07a,var(--red))}
+  .contact-photo{flex:none;width:116px;height:116px;border-radius:50%;object-fit:cover;object-position:center 18%;border:3px solid var(--green);box-shadow:0 0 0 5px var(--green-light),0 10px 22px rgba(0,60,40,.22);background:#fff}
+  .contact-info{min-width:0}
+  .contact-kicker{font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--green);margin:0 0 2px}
+  .contact-name{margin:0;font-size:24px;line-height:1.25;color:var(--text);font-weight:800}
+  .contact-role{margin:2px 0 0;font-size:14.5px;color:var(--muted);line-height:1.5}
+  .contact-desc{margin:8px 0 0;font-size:14px;color:var(--muted);line-height:1.6}
+  .contact-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .contact-btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:10px 18px;border-radius:999px;color:#fff;text-decoration:none;font-weight:700;font-size:15px;line-height:1.2;transition:transform .15s ease, box-shadow .15s ease, background .15s ease}
+  .contact-btn svg{width:20px;height:20px;flex:none;fill:currentColor}
+  .contact-btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,40,26,.25)}
+  .contact-btn:active{transform:translateY(0)}
+  .contact-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .btn-wa{background:#128C4B}
+  .btn-wa:hover{background:#0d7340}
+  .btn-fb{background:#1877F2}
+  .btn-fb:hover{background:#1463cc}
+  .contact-btn .btn-num{font-weight:600;font-size:13.5px;opacity:.92}
+  @media (max-width:640px){
+    .contact-card{flex-direction:column;text-align:center;padding:24px 18px 20px;gap:14px}
+    .contact-photo{width:104px;height:104px}
+    .contact-name{font-size:22px}
+    .contact-btns{justify-content:center}
+    .contact-btn{flex:1 1 100%;justify-content:center}
+  }
+
+  /* FLOATING */
+  #toTop{position:fixed;right:16px;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 16px);width:48px;height:48px;border-radius:50%;border:0;background:var(--green);color:#fff;font-size:20px;cursor:pointer;box-shadow:0 10px 24px rgba(0,60,40,.3);display:none;place-items:center;z-index:50}
+  #toTop.show{display:grid}
+  #toast{position:fixed;left:50%;bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);transform:translate(-50%,16px);background:#10201a;color:#eaf3ef;padding:11px 18px;border-radius:999px;font-size:14.5px;font-weight:600;box-shadow:0 12px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .25s ease;z-index:55;max-width:calc(100vw - 32px);text-align:center}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* PWA INSTALL BANNER */
+  .install-banner{position:fixed;left:50%;transform:translate(-50%,24px);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 14px);width:min(560px,calc(100vw - 24px));background:var(--card);color:var(--text);border:1px solid var(--card-border);border-radius:18px;box-shadow:0 18px 44px rgba(0,40,26,.28);padding:14px 16px;display:none;align-items:center;gap:13px;z-index:70;opacity:0;transition:opacity .3s ease, transform .3s ease}
+  .install-banner.show{display:flex;opacity:1;transform:translate(-50%,0)}
+  .install-banner img{width:52px;height:52px;border-radius:13px;flex:none;box-shadow:0 4px 12px rgba(0,60,40,.25)}
+  .install-text{flex:1;min-width:0}
+  .install-text b{display:block;font-size:16.5px;line-height:1.3}
+  .install-text span{display:block;font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:2px}
+  .install-actions{display:flex;flex-direction:column;gap:7px;flex:none}
+  .install-actions .do-install{border:0;background:var(--green);color:#fff;font-weight:700;font-size:14.5px;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;white-space:nowrap;transition:background .15s ease}
+  .install-actions .do-install:hover{background:var(--green-dark)}
+  .install-actions .do-later{border:0;background:transparent;color:var(--muted);font-weight:600;font-size:13.5px;border-radius:10px;padding:7px 10px;min-height:36px;cursor:pointer}
+  .install-actions .do-later:hover{color:var(--text);background:var(--chip)}
+  @media (max-width:480px){
+    .install-banner{gap:11px;padding:13px 13px}
+    .install-banner img{width:46px;height:46px;border-radius:12px}
+    .install-text b{font-size:15.5px}
+    .install-text span{font-size:13px}
+    .install-actions .do-install{padding:10px 13px;font-size:14px}
+  }
+
+  /* LARGE DESKTOP — wider canvas, 4-column card grid */
+  @media (min-width:1500px){
+    .hero-inner,.spotlight,.helpline,.toolbar-inner,main,.safety,footer{max-width:1280px}
+    .empty{max-width:1280px}
+    .grid{grid-template-columns:repeat(4,1fr);gap:14px}
+    .grid.list{grid-template-columns:1fr}
+    .hero h1{font-size:56px}
+  }
+  /* TABLET */
+  @media (max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .grid.list{grid-template-columns:1fr}
+    .help-grid{grid-template-columns:repeat(3,1fr)}
+  }
+  /* PHONE */
+  @media (max-width:640px){
+    .grid{grid-template-columns:1fr}
+    .grid.list{grid-template-columns:1fr}
+    .help-grid{grid-template-columns:repeat(2,1fr)}
+    .hero-inner{padding:22px 14px 20px}
+    .spotlight,.helpline,.safety{padding-left:14px;padding-right:14px}
+    main{padding:8px 14px 10px}
+    footer{padding:22px 14px 30px}
+    .toolbar{position:static}
+    .toolbar-inner{padding:12px 14px 10px}
+    .hero-decor::after{width:170px;height:170px;right:-50px;top:-50px}
+    .hero-decor::before{display:none}
+    .search-zone{max-width:100%}
+    .search-wrap{flex-wrap:wrap}
+    .search-wrap input{font-size:16px}
+    .search-wrap .go-btn{width:100%;padding:13px;font-size:17px;min-height:48px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .stat{min-width:0;padding:10px 6px;text-align:center;border-radius:12px}
+    .stat b{font-size:19px}
+    .stat span{font-size:12px}
+    .quick button{min-height:44px;padding:8px 14px}
+    .section-head{flex-wrap:wrap;row-gap:8px}
+    .section-head h2{font-size:20px}
+    .section-head>div:not(.sec-icon):not(.count){flex:1;min-width:0}
+    .card{padding:14px}
+    .icon-btn{width:44px;height:44px}
+    .grid.list .card .card-main{min-width:0}
+    .suggest{max-height:min(300px,55vh)}
+    .suggest .s-cat{display:none}
+    .help-item{padding:12px 6px}
+    .spot-box{padding:16px 14px}
+    .safety-box{flex-direction:column;gap:6px}
+    .result-line{margin-left:0;width:100%}
+    .kbd-hint{display:none}
+    #toTop{width:44px;height:44px;right:12px;font-size:18px}
+  }
+  /* SMALL PHONE */
+  @media (max-width:380px){
+    .hero h1{font-size:27px}
+    .flag{font-size:12px;padding:5px 10px}
+    .help-item b{font-size:19px}
+    .cat-btn{font-size:13.5px;padding:8px 11px}
+    .stat b{font-size:17px}
+    .stat span{font-size:11.5px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true"></div>
+
+<header class="hero">
+  <div class="hero-decor" aria-hidden="true"><span class="dot-grid"></span></div>
+  <div class="hero-inner">
+    <div class="hero-top">
+      <div class="flag"><span class="flag-dot"></span> বাংলাদেশ • অফিসিয়াল লিংক সংগ্রহ</div>
+      <div class="flag" style="background:rgba(244,42,65,.18)">✓ লিংকগুলো সংশ্লিষ্ট প্রতিষ্ঠানের আসল ওয়েবসাইটে যায়</div>
+    </div>
+    <h1>সব সরকারি সেবা<br><span>এক ঠিকানায়</span></h1>
+    <p class="lead">NID ডাউনলোড, জন্ম নিবন্ধন, পাসপোর্ট, জমির পর্চা, ট্যাক্স, চাকরি, স্বাস্থ্য, প্রবাসী সেবা — ১০০টির বেশি গুরুত্বপূর্ণ সরকারি পোর্টালের অফিসিয়াল লিংক, ক্যাটাগরি অনুযায়ী সাজানো।</p>
+
+    <div class="stats">
+      <div class="stat"><b id="totalCount" data-count="0">০টি</b><span>মোট লিংক</span></div>
+      <div class="stat"><b id="catCount" data-count="0">০টি</b><span>ক্যাটাগরি</span></div>
+      <div class="stat"><b id="favStat" data-count="0">০টি</b><span>আপনার প্রিয় সেবা</span></div>
+    </div>
+
+    <div class="search-zone">
+      <form class="search-wrap" id="searchForm" autocomplete="off">
+        <span class="s-icon" aria-hidden="true">🔍</span>
+        <input id="searchInput" type="search" placeholder="খুঁজুন — যেমন: NID, পাসপোর্ট, জন্ম নিবন্ধন, পর্চা, রেজাল্ট..." aria-label="সেবা খুঁজুন" aria-expanded="false" aria-controls="suggestBox">
+        <button type="button" class="clear-btn" id="clearBtn" aria-label="খোঁজা মুছুন">✕</button>
+        <button type="submit" class="go-btn">খুঁজুন</button>
+      </form>
+      <div class="suggest" id="suggestBox" role="listbox" aria-label="সাজেশন"></div>
+      <div class="kbd-hint">কীবোর্ডে <kbd>/</kbd> চাপলেই সার্চে যাবেন • <kbd>Esc</kbd> চাপলে খোঁজা মুছে যাবে</div>
+    </div>
+
+    <div class="quick">
+      <span>জনপ্রিয়:</span>
+      <button data-q="NID">NID ডাউনলোড</button>
+      <button data-q="জন্ম">জন্ম নিবন্ধন</button>
+      <button data-q="পাসপোর্ট">পাসপোর্ট</button>
+      <button data-q="পর্চা">ই-পর্চা</button>
+      <button data-q="রেজাল্ট">রেজাল্ট</button>
+      <button data-q="চাকরি">চাকরি</button>
+    </div>
+  </div>
+</header>
+
+<section class="spotlight" aria-label="সবচেয়ে বেশি ব্যবহৃত সেবা">
+  <div class="spot-box" id="spotBox">
+    <div class="spot-label">⭐ সবচেয়ে বেশি দরকারি সেবা</div>
+    <div class="spot-body" id="spotBody"></div>
+    <div class="spot-nav">
+      <button class="nav-btn" id="spotPrev" aria-label="আগের সেবা">‹</button>
+      <button class="nav-btn" id="spotNext" aria-label="পরের সেবা">›</button>
+      <div class="dots" id="spotDots"></div>
+    </div>
+  </div>
+</section>
+
+<section class="helpline" aria-label="জরুরি হেল্পলাইন">
+  <div class="helpline-box">
+    <div class="helpline-head">
+      <h2>📞 জরুরি হেল্পলাইন — ট্যাপ করলেই কল</h2>
+      <p>সরকারি তথ্য, জরুরি সেবা ও দপ্তরভিত্তিক সহায়তা</p>
+    </div>
+    <div class="help-grid">
+      <a class="help-item emergency" href="tel:999"><b>৯৯৯</b><span>জাতীয় জরুরি সেবা<br>পুলিশ • ফায়ার • অ্যাম্বুলেন্স</span></a>
+      <a class="help-item" href="tel:333"><b>৩৩৩</b><span>সরকারি তথ্য<br>ও সেবা</span></a>
+      <a class="help-item" href="tel:105"><b>১০৫</b><span>NID সংক্রান্ত<br>তথ্য</span></a>
+      <a class="help-item" href="tel:16122"><b>১৬১২২</b><span>ভূমি সেবা<br>হেল্পলাইন</span></a>
+      <a class="help-item" href="tel:16445"><b>১৬৪৪৫</b><span>পাসপোর্ট<br>হেল্পলাইন</span></a>
+      <a class="help-item" href="tel:16107"><b>১৬১০৭</b><span>BRTA<br>হেল্পলাইন</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="cats" id="catBar" role="tablist" aria-label="ক্যাটাগরি"></div>
+    <div class="tools-row">
+      <button class="tool-btn" id="favToggle" aria-pressed="false">♥ শুধু প্রিয় <span class="fav-n" id="favCount">০</span></button>
+      <button class="tool-btn" id="hotToggle" aria-pressed="false">★ জনপ্রিয় আগে</button>
+      <button class="tool-btn" id="viewToggle" aria-pressed="false">☰ লিস্ট ভিউ</button>
+      <span class="result-line" id="resultLine" role="status"></span>
+    </div>
+  </div>
+</div>
+
+<main id="main"></main>
+
+<div class="empty" id="emptyState">
+  <div class="big">🔍</div>
+  <h3 id="emptyTitle">কোনো সেবা পাওয়া যায়নি</h3>
+  <p id="emptyText">অন্য শব্দ দিয়ে খুঁজুন — যেমন “পাসপোর্ট”, “জমি”, “চাকরি” বা “বিল”।</p>
+  <button id="resetBtn">সব সেবা দেখুন</button>
+</div>
+
+<section class="safety">
+  <div class="safety-box">
+    <div style="font-size:22px;line-height:1">⚠️</div>
+    <div>
+      <h3>নিরাপত্তা সতর্কতা — নকল সাইট থেকে সাবধান</h3>
+      <p>বেশিরভাগ সরকারি ওয়েবসাইটের ঠিকানা <strong>.gov.bd</strong> দিয়ে শেষ হয়। তবে কিছু অফিসিয়াল প্রতিষ্ঠান নিজস্ব ডোমেইন ব্যবহার করে — যেমন জাতীয় বিশ্ববিদ্যালয় (nu.ac.bd), বাংলাদেশ ব্যাংক (bb.org.bd) বা সোনালী ব্যাংকের বিল পেমেন্ট। তাই লিংকে ক্লিকের পর ঠিকানাটি কার্ডে দেখানো ডোমেইনের সঙ্গে মিলিয়ে নিন। অচেনা সাইটে NID নম্বর, OTP বা পেমেন্টের তথ্য দেবেন না।</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="contact-card">
+    <img class="contact-photo" src="assets/profile.jpg" alt="মোঃ আব্দুল্লাহ-এর ছবি" width="116" height="116" loading="lazy">
+    <div class="contact-info">
+      <p class="contact-kicker">যোগাযোগ করুন</p>
+      <h2 class="contact-name">মোঃ আব্দুল্লাহ</h2>
+      <p class="contact-role">এই ওয়েবসাইটের নির্মাতা</p>
+      <p class="contact-desc">কোনো লিংক কাজ না করলে, নতুন সেবা যোগ করতে চাইলে বা ওয়েবসাইট নিয়ে কোনো পরামর্শ থাকলে সরাসরি যোগাযোগ করুন।</p>
+      <div class="contact-btns">
+        <a class="contact-btn btn-wa" href="https://wa.me/8801516590527" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp-এ মোঃ আব্দুল্লাহকে মেসেজ করুন">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          WhatsApp <span class="btn-num">০১৫১৬৫৯০৫২৭</span>
+        </a>
+        <a class="contact-btn btn-fb" href="https://www.facebook.com/profile.php?id=61594960424907" target="_blank" rel="noopener noreferrer" aria-label="Facebook-এ মোঃ আব্দুল্লাহ-এর প্রোফাইল">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook প্রোফাইল
+        </a>
+      </div>
+    </div>
+  </div>
+  <strong>সরকারি সেবা লিংক</strong> — বাংলাদেশের গুরুত্বপূর্ণ সরকারি পোর্টালগুলোর একটি সাজানো সংগ্রহ। সব সেবা সংশ্লিষ্ট সরকারি ওয়েবসাইটেই সম্পন্ন হয়; এই পেজ শুধু সঠিক ঠিকানায় পৌঁছে দেয়। ♥ প্রিয় তালিকা শুধু এই ভিজিটের জন্য মনে থাকে। কোনো লিংক কাজ না করলে সংশ্লিষ্ট দপ্তরের হেল্পলাইনে যোগাযোগ করুন।
+</footer>
+
+<button id="toTop" aria-label="উপরে যান">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="install-banner" id="installBanner" role="dialog" aria-label="অ্যাপ হিসেবে ইনস্টল করুন">
+  <img src="assets/icon-192.png" alt="" width="52" height="52">
+  <div class="install-text">
+    <b>অ্যাপ হিসেবে ইনস্টল করুন</b>
+    <span>হোম স্ক্রিন থেকে এক ক্লিকে খুলুন — ইন্টারনেট ছাড়াও চলবে</span>
+  </div>
+  <div class="install-actions">
+    <button class="do-install" id="installBtn" type="button">ইনস্টল করুন</button>
+    <button class="do-later" id="installLater" type="button">পরে</button>
+  </div>
+</div>
+
+<script>
+const CATEGORIES = [
+  {id:"national", name:"জাতীয় পোর্টাল", icon:"🏛️", color:"#006A4E", desc:"দেশের প্রধান সরকারি পোর্টাল ও এক ঠিকানায় সব সেবা"},
+  {id:"ministries", name:"মন্ত্রণালয় ও দপ্তর", icon:"🏢", color:"#6d28d9", desc:"সব মন্ত্রণালয় ও বিভাগের অফিসিয়াল ওয়েবসাইট"},
+  {id:"identity", name:"পরিচয় ও নাগরিক সেবা", icon:"🪪", color:"#0e7a5f", desc:"NID, জন্ম নিবন্ধন ও নাগরিক পরিচয় সংক্রান্ত সেবা"},
+  {id:"passport", name:"পাসপোর্ট ও পুলিশ", icon:"🛂", color:"#1565a8", desc:"ই-পাসপোর্ট আবেদন, পুলিশ ক্লিয়ারেন্স ও সংশ্লিষ্ট দপ্তর"},
+  {id:"land", name:"জমি ও ভূমি সেবা", icon:"🗺️", color:"#8a6d1c", desc:"পর্চা, নামজারি, খাজনা ও ভূমি রেকর্ড"},
+  {id:"tax", name:"কর ও অর্থ", icon:"💰", color:"#5b4bc4", desc:"আয়কর, টিন, ভ্যাট, চালান ও ব্যাংকিং"},
+  {id:"transport", name:"যানবাহন ও টিকিট", icon:"🚆", color:"#b3540a", desc:"ড্রাইভিং লাইসেন্স, গাড়ির সেবা ও ট্রেনের টিকিট"},
+  {id:"infra", name:"যোগাযোগ ও অবকাঠামো", icon:"🏗️", color:"#155e75", desc:"টেলিযোগাযোগ, রেলওয়ে, সড়ক, ডাক ও প্রকৌশল দপ্তর"},
+  {id:"education", name:"শিক্ষা", icon:"🎓", color:"#0f766e", desc:"বোর্ড রেজাল্ট, বিশ্ববিদ্যালয়, ভর্তি ও অনলাইন শেখা"},
+  {id:"health", name:"স্বাস্থ্য", icon:"🏥", color:"#be185d", desc:"স্বাস্থ্য অধিদপ্তর, হাসপাতাল, টিকা ও ঔষধ প্রশাসন"},
+  {id:"jobs", name:"চাকরি ও টেন্ডার", icon:"💼", color:"#9d2c4a", desc:"সরকারি চাকরির আবেদন, BPSC ও সরকারি টেন্ডার"},
+  {id:"recruitment", name:"চাকরি ও নিয়োগ", icon:"🎯", color:"#b91c1c", desc:"সেনাবাহিনী, নৌবাহিনী, বিমান বাহিনী, পুলিশসহ সব বাহিনীতে নিয়োগের সরাসরি আবেদন"},
+  {id:"probashi", name:"প্রবাসী সেবা", icon:"✈️", color:"#0369a1", desc:"বিদেশে চাকরি, BMET ক্লিয়ারেন্স ও প্রবাসী কল্যাণ"},
+  {id:"utility", name:"বিদ্যুৎ, গ্যাস ও বিল", icon:"💡", color:"#a16207", desc:"বিদ্যুৎ বিল ও সব ইউটিলিটি পেমেন্ট"},
+  {id:"others", name:"বিচার ও অন্যান্য", icon:"⚖️", color:"#475569", desc:"আদালত, সামাজিক ভাতা ও অন্যান্য গুরুত্বপূর্ণ সেবা"}
+];
+
+const LINKS = [
+  {cat:"national", title:"বাংলাদেশ জাতীয় তথ্য বাতায়ন", desc:"সব মন্ত্রণালয়, বিভাগ ও সরকারি অফিসের তথ্যের প্রধান পোর্টাল।", url:"https://bangladesh.gov.bd/", hot:true},
+  {cat:"national", title:"মাইগভ — MyGov", desc:"এক ঠিকানায় শত শত সরকারি সেবার আবেদন ও ট্র্যাকিং।", url:"https://www.mygov.bd/", hot:true},
+  {cat:"national", title:"ডি-নথি", desc:"সরকারি অফিসের ই-ফাইল ও নথি ব্যবস্থাপনা সিস্টেম।", url:"https://dnothi.gov.bd/"},
+  {cat:"national", title:"বাংলাদেশ গেজেট", desc:"সরকারি গেজেট, বিজ্ঞপ্তি ও প্রজ্ঞাপনের অফিসিয়াল প্রকাশনা।", url:"https://www.dpp.gov.bd/"},
+  {cat:"national", title:"তথ্য অধিকার (RTI)", desc:"তথ্য অধিকার আইনে তথ্য চাওয়ার আবেদন ও নির্দেশিকা।", url:"https://rti.gov.bd/"},
+  {cat:"national", title:"একসেবা — EkSheba", desc:"সরকারি সেবার আবেদনের একক অনলাইন প্ল্যাটফর্ম।", url:"https://eksheba.gov.bd/", keywords:"eksheba একসেবা সেবা আবেদন"},
+  {cat:"national", title:"সরকারি ফরম পোর্টাল", desc:"সব সরকারি আবেদন ফরম এক জায়গায় — ডাউনলোড ও পূরণ।", url:"https://forms.gov.bd/", keywords:"form ফরম আবেদন ফরম ডাউনলোড"},
+  {cat:"national", title:"মন্ত্রিপরিষদ বিভাগ", desc:"সরকারের সিদ্ধান্ত, পরিপত্র ও মন্ত্রিপরিষদের কার্যক্রম।", url:"https://cabinet.gov.bd/"},
+  {cat:"national", title:"বাংলাদেশ পরিসংখ্যান ব্যুরো (BBS)", desc:"জনশুমারি, জাতীয় জরিপ ও সব সরকারি পরিসংখ্যানের অফিসিয়াল উৎস।", url:"https://bbs.gov.bd/", keywords:"bbs statistics পরিসংখ্যান জনশুমারি"},
+
+  {cat:"ministries", title:"সমাজকল্যাণ মন্ত্রণালয়", desc:"সামাজিক সুরক্ষা, ভাতা ও সমাজকল্যাণ কর্মসূচির নীতি ও তথ্য।", url:"https://msw.gov.bd/", keywords:"social welfare সমাজকল্যাণ ভাতা"},
+  {cat:"ministries", title:"পররাষ্ট্র মন্ত্রণালয়", desc:"কূটনীতি, দূতাবাস ও বিদেশে বাংলাদেশি নাগরিকদের সেবা তথ্য।", url:"https://mofa.gov.bd/", keywords:"foreign affairs mofa পররাষ্ট্র দূতাবাস"},
+  {cat:"ministries", title:"স্বরাষ্ট্র মন্ত্রণালয়", desc:"আইন-শৃঙ্খলা, পুলিশ ও অভ্যন্তরীণ নিরাপত্তা সংক্রান্ত তথ্য।", url:"https://mha.gov.bd/", keywords:"home affairs mha স্বরাষ্ট্র"},
+  {cat:"ministries", title:"শিক্ষা মন্ত্রণালয়", desc:"শিক্ষা মন্ত্রণালয়ের নীতি, নোটিশ ও সেবাসমূহ।", url:"https://moedu.gov.bd/", keywords:"education ministry শিক্ষা মন্ত্রণালয়"},
+  {cat:"ministries", title:"অর্থ মন্ত্রণালয়", desc:"বাজেট, অর্থনীতি ও সরকারি অর্থ ব্যবস্থাপনার তথ্য।", url:"https://mof.gov.bd/", keywords:"finance ministry অর্থ বাজেট"},
+  {cat:"ministries", title:"স্থানীয় সরকার বিভাগ", desc:"সিটি কর্পোরেশন, পৌরসভা ও ইউনিয়ন পরিষদ সংক্রান্ত তথ্য।", url:"https://lgd.gov.bd/", keywords:"local government lgd স্থানীয় সরকার"},
+  {cat:"ministries", title:"ধর্ম বিষয়ক মন্ত্রণালয়", desc:"হজ, ধর্মীয় প্রতিষ্ঠান ও ধর্ম বিষয়ক সেবার তথ্য।", url:"https://mora.gov.bd/", keywords:"religious affairs mora ধর্ম হজ"},
+  {cat:"ministries", title:"যুব ও ক্রীড়া মন্ত্রণালয়", desc:"যুব উন্নয়ন, প্রশিক্ষণ ও ক্রীড়া সংক্রান্ত তথ্য ও সেবা।", url:"https://moys.gov.bd/", keywords:"youth sports moys যুব ক্রীড়া"},
+
+  {cat:"identity", title:"এনআইডি সেবা — NID Services", desc:"NID কার্ড ডাউনলোড, তথ্য সংশোধন, হারানো কার্ড ও নতুন ভোটার নিবন্ধন।", url:"https://services.nidw.gov.bd/", hot:true, keywords:"nid download ভোটার আইডি কার্ড"},
+  {cat:"identity", title:"জন্ম ও মৃত্যু নিবন্ধন — BDRIS", desc:"জন্ম ও মৃত্যু নিবন্ধনের প্রধান পোর্টাল।", url:"https://bdris.gov.bd/", hot:true, keywords:"birth certificate জন্ম সনদ"},
+  {cat:"identity", title:"জন্ম নিবন্ধন — নতুন আবেদন", desc:"নতুন জন্ম নিবন্ধনের অনলাইন আবেদন ফরম।", url:"https://bdris.gov.bd/br/application", keywords:"birth registration apply জন্ম নিবন্ধন আবেদন"},
+  {cat:"identity", title:"জন্ম নিবন্ধন — সংশোধন", desc:"জন্ম সনদে নাম, তারিখ বা তথ্য সংশোধনের আবেদন।", url:"https://bdris.gov.bd/br/correction", keywords:"correction সংশোধন"},
+  {cat:"identity", title:"জন্ম নিবন্ধন যাচাই", desc:"জন্ম নিবন্ধন নম্বর দিয়ে সনদের সত্যতা যাচাই করুন।", url:"https://everify.bdris.gov.bd/", keywords:"verify যাচাই চেক"},
+  {cat:"identity", title:"রেজিস্ট্রার জেনারেলের কার্যালয়", desc:"জন্ম ও মৃত্যু নিবন্ধন অধিদপ্তরের অফিসিয়াল ওয়েবসাইট।", url:"https://orgbdr.gov.bd/"},
+
+  {cat:"passport", title:"ই-পাসপোর্ট — অনলাইন আবেদন", desc:"নতুন ই-পাসপোর্ট আবেদন, নবায়ন, ফি ও অ্যাপয়েন্টমেন্ট।", url:"https://www.epassport.gov.bd/", hot:true, keywords:"e-passport passport apply পাসপোর্ট"},
+  {cat:"passport", title:"পুলিশ ক্লিয়ারেন্স সার্টিফিকেট", desc:"বিদেশ যাওয়া ও চাকরির জন্য পুলিশ ক্লিয়ারেন্সের অনলাইন আবেদন।", url:"https://pcc.police.gov.bd/", hot:true, keywords:"police clearance pcc"},
+  {cat:"passport", title:"পাসপোর্ট অধিদপ্তর (DIP)", desc:"ইমিগ্রেশন ও পাসপোর্ট অধিদপ্তরের অফিসিয়াল সাইট।", url:"https://dip.gov.bd/"},
+  {cat:"passport", title:"বাংলাদেশ পুলিশ", desc:"বাংলাদেশ পুলিশের অফিসিয়াল ওয়েবসাইট ও সেবাসমূহ।", url:"https://www.police.gov.bd/"},
+
+  {cat:"land", title:"ভূমি সেবা পোর্টাল", desc:"সব ভূমি সেবার একক পোর্টাল — land.gov.bd", url:"https://land.gov.bd/", hot:true, keywords:"land জমি ভূমি"},
+  {cat:"land", title:"ই-পর্চা — খতিয়ান / পর্চা", desc:"অনলাইনে খতিয়ান ও পর্চা (RS, BS, CS) দেখা ও ডাউনলোড।", url:"https://eporcha.gov.bd/", hot:true, keywords:"porcha khatian পর্চা খতিয়ান"},
+  {cat:"land", title:"ই-নামজারি (মিউটেশন)", desc:"জমির নামজারি / মিউটেশনের অনলাইন আবেদন ও অবস্থা যাচাই।", url:"https://mutation.land.gov.bd/", keywords:"mutation নামজারি"},
+  {cat:"land", title:"ভূমি উন্নয়ন কর (খাজনা)", desc:"অনলাইনে জমির খাজনা / ভূমি উন্নয়ন কর পরিশোধ।", url:"https://ldtax.gov.bd/", keywords:"khajna tax খাজনা"},
+  {cat:"land", title:"ডিজিটাল ভূমি রেকর্ড (DLRMS)", desc:"ডিজিটাল ভূমি রেকর্ড ও ম্যাপ ব্যবস্থাপনা সিস্টেম।", url:"https://dlrms.land.gov.bd/"},
+  {cat:"land", title:"ভূমি মামলা যাচাই", desc:"ভূমি সংক্রান্ত মামলার অবস্থা অনলাইনে যাচাই।", url:"https://case.gov.bd/", keywords:"case মামলা"},
+
+  {cat:"tax", title:"আয়কর ই-রিটার্ন", desc:"অনলাইনে আয়কর রিটার্ন দাখিল — e-Return।", url:"https://etaxnbr.gov.bd/", hot:true, keywords:"income tax return আয়কর রিটার্ন"},
+  {cat:"tax", title:"ই-টিন রেজিস্ট্রেশন (e-TIN)", desc:"নতুন টিন সার্টিফিকেট নিবন্ধন ও ডাউনলোড।", url:"https://secure.incometax.gov.bd/TINHome", hot:true, keywords:"tin টিন"},
+  {cat:"tax", title:"জাতীয় রাজস্ব বোর্ড (NBR)", desc:"কর, ভ্যাট ও কাস্টমস সংক্রান্ত সব তথ্য ও সেবা।", url:"https://nbr.gov.bd/"},
+  {cat:"tax", title:"ভ্যাট অনলাইন", desc:"ভ্যাট নিবন্ধন (BIN), রিটার্ন ও ভ্যাট সংক্রান্ত সেবা।", url:"https://vat.gov.bd/", keywords:"vat bin ভ্যাট"},
+  {cat:"tax", title:"এ-চালান — সরকারি ফি পেমেন্ট", desc:"সরকারি ফি ও চালান অনলাইনে জমা দেওয়ার সিস্টেম।", url:"https://ibas.finance.gov.bd/acs", keywords:"chalan চালান ফি"},
+  {cat:"tax", title:"বাংলাদেশ ব্যাংক", desc:"কেন্দ্রীয় ব্যাংক — মুদ্রানীতি, ব্যাংকিং তথ্য ও সার্কুলার।", url:"https://www.bb.org.bd/"},
+  {cat:"tax", title:"বাংলাদেশ কাস্টমস", desc:"আমদানি-রপ্তানি, শুল্ক ও কাস্টমস সংক্রান্ত সেবা ও তথ্য।", url:"https://customs.gov.bd/", keywords:"customs কাস্টমস শুল্ক"},
+
+  {cat:"transport", title:"BRTA সার্ভিস পোর্টাল", desc:"ড্রাইভিং লাইসেন্স আবেদন ও নবায়ন, গাড়ির রেজিস্ট্রেশন ও ফিটনেস।", url:"https://bsp.brta.gov.bd/", hot:true, keywords:"driving licence license ড্রাইভিং লাইসেন্স brta"},
+  {cat:"transport", title:"রেলওয়ে ই-টিকিট", desc:"বাংলাদেশ রেলওয়ের অনলাইন ট্রেন টিকিট বুকিং।", url:"https://eticket.railway.gov.bd/", hot:true, keywords:"train ticket ট্রেন টিকিট rail"},
+
+  {cat:"infra", title:"বিটিআরসি — টেলিযোগাযোগ নিয়ন্ত্রণ কমিশন", desc:"সিম নিবন্ধন, মোবাইল ও ইন্টারনেট সেবা সংক্রান্ত অভিযোগ ও তথ্য।", url:"https://btrc.gov.bd/", keywords:"btrc telecom সিম মোবাইল ইন্টারনেট অভিযোগ"},
+  {cat:"infra", title:"বিটিসিএল — বাংলাদেশ টেলিকমিউনিকেশন্স", desc:"সরকারি টেলিফোন ও ইন্টারনেট সেবা, বিল ও নতুন সংযোগ।", url:"https://btcl.gov.bd/", keywords:"btcl telephone টেলিফোন ইন্টারনেট"},
+  {cat:"infra", title:"বাংলাদেশ রেলওয়ে", desc:"রেলওয়ের অফিসিয়াল সাইট — ট্রেনের সময়সূচি, তথ্য ও নোটিশ।", url:"https://railway.gov.bd/", keywords:"railway রেলওয়ে ট্রেন সময়সূচি"},
+  {cat:"infra", title:"স্থানীয় সরকার প্রকৌশল অধিদপ্তর (LGED)", desc:"গ্রামীণ সড়ক, সেতু ও স্থানীয় অবকাঠামো উন্নয়নের তথ্য।", url:"https://lged.gov.bd/", keywords:"lged প্রকৌশল গ্রামীণ সড়ক"},
+  {cat:"infra", title:"সড়ক ও জনপথ অধিদপ্তর (RHD)", desc:"জাতীয় মহাসড়ক ও সড়ক নেটওয়ার্কের তথ্য ও প্রকল্প।", url:"https://rhd.gov.bd/", keywords:"rhd roads highways সড়ক মহাসড়ক"},
+  {cat:"infra", title:"বাংলাদেশ ডাক বিভাগ", desc:"ডাক সেবা, পার্সেল, ই-পোস্ট ও ডাকঘর সঞ্চয় সেবা।", url:"https://bangladeshpost.gov.bd/", keywords:"post office ডাক পার্সেল ডাকঘর"},
+
+  {cat:"education", title:"শিক্ষা বোর্ড রেজাল্ট (SSC / HSC)", desc:"SSC, HSC, JSCসহ সব পাবলিক পরীক্ষার ফলাফল।", url:"https://www.educationboardresults.gov.bd/", hot:true, keywords:"result ssc hsc রেজাল্ট ফলাফল"},
+  {cat:"education", title:"শিক্ষা বোর্ড রেজাল্ট — বিকল্প সাইট", desc:"ফলাফল প্রকাশের দিন মূল সাইট ব্যস্ত থাকলে এই ঠিকানা ব্যবহার করুন।", url:"https://eduboardresults.gov.bd/", keywords:"result রেজাল্ট"},
+  {cat:"education", title:"খাতা পুনঃনিরীক্ষণ আবেদন", desc:"বোর্ড পরীক্ষার খাতা পুনঃনিরীক্ষণ / বোর্ড চ্যালেঞ্জের আবেদন।", url:"https://rescrutiny.eduboardresults.gov.bd/", keywords:"rescrutiny board challenge পুনঃনিরীক্ষণ"},
+  {cat:"education", title:"জাতীয় বিশ্ববিদ্যালয় (NU)", desc:"ভর্তি, ফরম পূরণ, রেজাল্ট ও নোটিশ — জাতীয় বিশ্ববিদ্যালয়।", url:"https://www.nu.ac.bd/", keywords:"national university nu admission"},
+  {cat:"education", title:"ঢাকা শিক্ষা বোর্ড", desc:"ঢাকা বোর্ডের নোটিশ, রেজাল্ট ও সেবাসমূহ।", url:"https://www.dhakaeducationboard.gov.bd/"},
+  {cat:"education", title:"মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর", desc:"DSHE — শিক্ষা প্রতিষ্ঠান ও শিক্ষক সংক্রান্ত সেবা।", url:"https://dshe.gov.bd/"},
+  {cat:"education", title:"মুক্তপাঠ — অনলাইন কোর্স", desc:"সরকারি ফ্রি অনলাইন কোর্স ও প্রশিক্ষণ প্ল্যাটফর্ম।", url:"https://muktopaath.gov.bd/", keywords:"course কোর্স training প্রশিক্ষণ"},
+  {cat:"education", title:"কারিগরি শিক্ষা বোর্ড (BTEB)", desc:"ডিপ্লোমা ও কারিগরি শিক্ষার ভর্তি, রেজাল্ট ও নোটিশ।", url:"https://bteb.gov.bd/", keywords:"bteb diploma ডিপ্লোমা কারিগরি"},
+  {cat:"education", title:"বাংলাদেশ শিক্ষা তথ্য ও পরিসংখ্যান ব্যুরো (BANBEIS)", desc:"শিক্ষা সংক্রান্ত জাতীয় তথ্য, পরিসংখ্যান, জরিপ ও গবেষণা প্রতিবেদন।", url:"https://banbeis.gov.bd/", keywords:"banbeis education statistics শিক্ষা তথ্য পরিসংখ্যান"},
+  {cat:"education", title:"প্রাথমিক শিক্ষা অধিদপ্তর", desc:"প্রাথমিক বিদ্যালয়, প্রাথমিক শিক্ষক ও উপবৃত্তি সংক্রান্ত তথ্য ও সেবা।", url:"https://dpe.gov.bd/", keywords:"dpe primary প্রাথমিক শিক্ষক উপবৃত্তি"},
+  {cat:"education", title:"মাদ্রাসা শিক্ষা বোর্ড", desc:"দাখিল ও আলিম পরীক্ষার ভর্তি, ফরম পূরণ, রেজাল্ট ও নোটিশ।", url:"https://bmeb.gov.bd/", keywords:"bmeb madrasah মাদ্রাসা দাখিল আলিম রেজাল্ট"},
+  {cat:"education", title:"জাতীয় শিক্ষাক্রম ও পাঠ্যপুস্তক বোর্ড (NCTB)", desc:"সব শ্রেণির পাঠ্যপুস্তক ফ্রি ডাউনলোড ও শিক্ষাক্রমের তথ্য।", url:"https://nctb.gov.bd/", keywords:"nctb textbook পাঠ্যপুস্তক বই ডাউনলোড"},
+  {cat:"education", title:"বিশ্ববিদ্যালয় মঞ্জুরি কমিশন (UGC)", desc:"সব বিশ্ববিদ্যালয়ের তালিকা, উচ্চশিক্ষা নীতি ও তথ্য।", url:"https://ugc.gov.bd/", keywords:"ugc university বিশ্ববিদ্যালয়"},
+  {cat:"education", title:"বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়", desc:"উন্মুক্ত ও দূরশিক্ষণে ভর্তি, প্রোগ্রাম, রেজাল্ট ও নোটিশ।", url:"https://bou.ac.bd/", keywords:"bou open university উন্মুক্ত ভর্তি"},
+  {cat:"education", title:"GST গুচ্ছ ভর্তি পরীক্ষা", desc:"গুচ্ছভুক্ত বিশ্ববিদ্যালয়গুলোতে ভর্তি পরীক্ষার আবেদন ও ফলাফল।", url:"https://gstadmission.ac.bd/", keywords:"gst admission গুচ্ছ ভর্তি পরীক্ষা বিশ্ববিদ্যালয়"},
+  {cat:"education", title:"ঢাকা বিশ্ববিদ্যালয়", desc:"ঢাকা বিশ্ববিদ্যালয়ের ভর্তি, রেজাল্ট, নোটিশ ও তথ্য।", url:"https://du.ac.bd/", keywords:"du dhaka university ঢাবি ভর্তি"},
+
+  {cat:"health", title:"স্বাস্থ্য অধিদপ্তর (DGHS)", desc:"সরকারি হাসপাতাল, স্বাস্থ্য তথ্য, নোটিশ ও স্বাস্থ্য সেবাসমূহ।", url:"https://dghs.gov.bd/", hot:true, keywords:"dghs health স্বাস্থ্য হাসপাতাল"},
+  {cat:"health", title:"স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়", desc:"স্বাস্থ্য নীতি, পরিবার পরিকল্পনা ও মন্ত্রণালয়ের তথ্য।", url:"https://mohfw.gov.bd/", keywords:"mohfw health ministry স্বাস্থ্য মন্ত্রণালয়"},
+  {cat:"health", title:"ঔষধ প্রশাসন অধিদপ্তর", desc:"ঔষধের লাইসেন্স, নিবন্ধন ও ঔষধ সংক্রান্ত তথ্য ও অভিযোগ।", url:"https://dgda.gov.bd/", keywords:"dgda drug ঔষধ ফার্মেসি লাইসেন্স"},
+  {cat:"health", title:"ঢাকা মেডিকেল কলেজ হাসপাতাল", desc:"ঢাকা মেডিকেল কলেজ হাসপাতালের সেবা, তথ্য ও নোটিশ।", url:"https://dmch.gov.bd/", keywords:"dmch hospital মেডিকেল হাসপাতাল"},
+  {cat:"health", title:"রোগতত্ত্ব, রোগ নিয়ন্ত্রণ ও গবেষণা ইনস্টিটিউট (IEDCR)", desc:"রোগ প্রাদুর্ভাবের তথ্য, মহামারি সতর্কতা ও গবেষণা।", url:"https://iedcr.gov.bd/", keywords:"iedcr disease রোগ মহামারি"},
+  {cat:"health", title:"স্বাস্থ্য অধিদপ্তর নিয়োগ", desc:"স্বাস্থ্য অধিদপ্তরের সব নিয়োগ বিজ্ঞপ্তির অনলাইন আবেদন।", url:"https://dghs.teletalk.com.bd/", keywords:"dghs job নিয়োগ চাকরি আবেদন"},
+  {cat:"health", title:"সুরক্ষা — টিকা সনদ", desc:"কোভিড টিকা নিবন্ধন ও টিকা সনদ ডাউনলোড।", url:"https://surokkha.gov.bd/", keywords:"vaccine certificate টিকা সুরক্ষা"},
+
+  {cat:"jobs", title:"সরকারি চাকরি — টেলিটক অলজবস", desc:"সব সরকারি চাকরির বিজ্ঞপ্তি ও অনলাইন আবেদন এক জায়গায়।", url:"https://alljobs.teletalk.com.bd/", hot:true, keywords:"job chakri চাকরি teletalk"},
+  {cat:"jobs", title:"BPSC — সরকারি কর্ম কমিশন", desc:"BCSসহ সরকারি নিয়োগের বিজ্ঞপ্তি, ফলাফল ও নোটিশ।", url:"https://bpsc.gov.bd/", hot:true, keywords:"bcs bpsc বিসিএস"},
+  {cat:"jobs", title:"BPSC অনলাইন আবেদন", desc:"BCS ও অন্যান্য BPSC নিয়োগ পরীক্ষার অনলাইন আবেদন।", url:"https://bpsc.teletalk.com.bd/", keywords:"bcs apply আবেদন"},
+  {cat:"jobs", title:"জাতীয় ই-জিপি — সরকারি টেন্ডার", desc:"সরকারি ক্রয় ও টেন্ডারের (e-GP) অফিসিয়াল পোর্টাল।", url:"https://www.eprocure.gov.bd/", keywords:"tender egp টেন্ডার দরপত্র"},
+  {cat:"jobs", title:"NISE — দক্ষ যুব প্ল্যাটফর্ম", desc:"দক্ষ যুবদের চাকরি ও দক্ষতা উন্নয়ন প্ল্যাটফর্ম।", url:"https://nise.gov.bd/", keywords:"skill job দক্ষতা"},
+
+  {cat:"recruitment", title:"Bdjobs — চাকরির পোর্টাল", desc:"দেশের সবচেয়ে বড় জব সাইট — সরকারি ও বেসরকারি সব চাকরির বিজ্ঞপ্তি ও অনলাইন আবেদন।", url:"https://www.bdjobs.com/", tag:"বেসরকারি জব সাইট", keywords:"bdjobs job chakri চাকরি বেসরকারি নিয়োগ"},
+  {cat:"recruitment", title:"বাংলাদেশ সেনাবাহিনীতে যোগদান", desc:"বাংলাদেশ সেনাবাহিনীতে অফিসার ও অন্যান্য পদে যোগদানের অনলাইন আবেদন।", url:"https://joinbangladesharmy.army.mil.bd/", keywords:"army সেনাবাহিনী join army নিয়োগ ভর্তি"},
+  {cat:"recruitment", title:"বাংলাদেশ নৌবাহিনীতে যোগদান", desc:"বাংলাদেশ নৌবাহিনীতে যোগদানের অনলাইন আবেদন ও নিয়োগ তথ্য।", url:"https://joinnavy.navy.mil.bd/", keywords:"navy নৌবাহিনী join navy নিয়োগ ভর্তি"},
+  {cat:"recruitment", title:"বাংলাদেশ বিমান বাহিনীতে যোগদান", desc:"বাংলাদেশ বিমান বাহিনীতে যোগদানের অনলাইন আবেদন ও নিয়োগ তথ্য।", url:"https://joinairforce.baf.mil.bd/", keywords:"air force বিমান বাহিনী baf নিয়োগ ভর্তি"},
+  {cat:"recruitment", title:"বাংলাদেশ পুলিশ নিয়োগ", desc:"বাংলাদেশ পুলিশে কনস্টেবলসহ বিভিন্ন পদে নিয়োগের অনলাইন আবেদন।", url:"https://police.teletalk.com.bd/", keywords:"police পুলিশ constable কনস্টেবল নিয়োগ আবেদন"},
+  {cat:"recruitment", title:"বর্ডার গার্ড বাংলাদেশ (BGB) নিয়োগ", desc:"বর্ডার গার্ড বাংলাদেশে (BGB) সিপাহীসহ বিভিন্ন পদে নিয়োগের আবেদন।", url:"https://bgb.teletalk.com.bd/", keywords:"bgb বর্ডার গার্ড সিপাহী নিয়োগ আবেদন"},
+  {cat:"recruitment", title:"আনসার ও ভিডিপি নিয়োগ", desc:"বাংলাদেশ আনসার ও গ্রাম প্রতিরক্ষা বাহিনীতে নিয়োগের অনলাইন আবেদন।", url:"https://ansar.teletalk.com.bd/", keywords:"ansar আনসার vdp ভিডিপি নিয়োগ আবেদন"},
+  {cat:"recruitment", title:"কারা অধিদপ্তর নিয়োগ", desc:"কারা অধিদপ্তরে কারারক্ষীসহ বিভিন্ন পদে নিয়োগের অনলাইন আবেদন।", url:"https://prison.teletalk.com.bd/", keywords:"prison কারা কারারক্ষী নিয়োগ আবেদন"},
+  {cat:"recruitment", title:"সৈনিক ভর্তি — সেনাবাহিনী", desc:"বাংলাদেশ সেনাবাহিনীতে সৈনিক পদে ভর্তির অনলাইন আবেদন।", url:"https://sainik.teletalk.com.bd/", keywords:"sainik সৈনিক army সেনাবাহিনী ভর্তি নিয়োগ"},
+
+  {cat:"probashi", title:"BMET — জনশক্তি কর্মসংস্থান ব্যুরো", desc:"বিদেশে কর্মসংস্থান, নিবন্ধন ও প্রবাসী কর্মী সেবা।", url:"https://bmet.gov.bd/", hot:true, keywords:"bmet probashi প্রবাসী বিদেশ"},
+  {cat:"probashi", title:"BMET কর্মী পোর্টাল — ক্লিয়ারেন্স কার্ড", desc:"বিদেশগামী কর্মীদের স্মার্ট / ক্লিয়ারেন্স কার্ডের আবেদন (সম্পূর্ণ ফ্রি)।", url:"https://employee.oep.gov.bd/", hot:true, keywords:"clearance card ক্লিয়ারেন্স স্মার্ট কার্ড"},
+  {cat:"probashi", title:"প্রবাসী কল্যাণ মন্ত্রণালয়", desc:"প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়।", url:"https://probashi.gov.bd/"},
+  {cat:"probashi", title:"ওভারসিজ এমপ্লয়মেন্ট প্ল্যাটফর্ম (OEP)", desc:"বিদেশে চাকরির সরকারি প্ল্যাটফর্ম।", url:"https://oep.gov.bd/", keywords:"oep overseas job"},
+  {cat:"probashi", title:"রিক্রুটিং এজেন্সি যাচাই (RAIMS)", desc:"রিক্রুটিং এজেন্সির লাইসেন্স ও বৈধতা যাচাই করুন।", url:"https://raims.oep.gov.bd/", keywords:"agency verify এজেন্সি যাচাই"},
+  {cat:"probashi", title:"BMET প্রশিক্ষণ পোর্টাল", desc:"বিদেশগামীদের প্রশিক্ষণ কোর্স ও সার্টিফিকেট।", url:"https://training.oep.gov.bd/", keywords:"training প্রশিক্ষণ"},
+
+  {cat:"utility", title:"একপে — সব বিল এক জায়গায়", desc:"বিদ্যুৎ, গ্যাস, পানি, টেলিফোনসহ সব ইউটিলিটি বিল পেমেন্ট।", url:"https://www.ekpay.gov.bd/", hot:true, keywords:"bill pay বিল ekpay"},
+  {cat:"utility", title:"DPDC — ঢাকা দক্ষিণ বিদ্যুৎ", desc:"ঢাকা পাওয়ার ডিস্ট্রিবিউশন কোম্পানি — বিল ও সেবা।", url:"https://dpdc.gov.bd/", keywords:"electricity bill বিদ্যুৎ বিল"},
+  {cat:"utility", title:"DESCO ই-বিল — ঢাকা উত্তর", desc:"DESCO গ্রাহকদের অনলাইন বিল দেখা ও পেমেন্ট।", url:"https://desco.org.bd/ebill", keywords:"desco bill বিদ্যুৎ"},
+  {cat:"utility", title:"NESCO কাস্টমার পোর্টাল", desc:"উত্তরাঞ্চলের বিদ্যুৎ গ্রাহক সেবা ও বিল পেমেন্ট।", url:"https://customer.nesco.gov.bd/", keywords:"nesco বিদ্যুৎ বিল"},
+  {cat:"utility", title:"WZPDCL — পশ্চিমাঞ্চল বিদ্যুৎ", desc:"খুলনা-বরিশাল অঞ্চলের বিদ্যুৎ বিল ও গ্রাহক সেবা।", url:"https://wzpdcl.gov.bd/", keywords:"wzpdcl বিদ্যুৎ"},
+  {cat:"utility", title:"সোনালী ব্যাংক বিল পেমেন্ট", desc:"ওয়াসাসহ বিভিন্ন প্রতিষ্ঠানের বিল সোনালী ব্যাংকে পরিশোধ।", url:"https://billpay.sonalibank.com.bd/", keywords:"wasa bill ওয়াসা পানি বিল"},
+
+  {cat:"others", title:"বাংলাদেশ জুডিসিয়ারি", desc:"আদালত, মামলার তথ্য ও বিচার বিভাগের পোর্টাল।", url:"https://judiciary.gov.bd/", keywords:"court আদালত judiciary"},
+  {cat:"others", title:"বাংলাদেশ সুপ্রিম কোর্ট", desc:"সুপ্রিম কোর্টের মামলার কার্যতালিকা, রায় ও নোটিশ।", url:"https://supremecourt.gov.bd/", keywords:"supreme court সুপ্রিম কোর্ট মামলা রায়"},
+  {cat:"others", title:"সমাজসেবা অধিদপ্তর", desc:"বয়স্ক ভাতা, বিধবা ভাতা, প্রতিবন্ধী ভাতাসহ সামাজিক সুরক্ষা সেবা।", url:"https://dss.gov.bd/", keywords:"allowance ভাতা বয়স্ক ভাতা বিধবা প্রতিবন্ধী"},
+  {cat:"others", title:"ফায়ার সার্ভিস ও সিভিল ডিফেন্স", desc:"অগ্নি নিরাপত্তা, লাইসেন্স ও জরুরি উদ্ধার সেবা।", url:"https://fireservice.gov.bd/", keywords:"fire service ফায়ার সার্ভিস"}
+];
+
+const catById = {}; CATEGORIES.forEach(c => catById[c.id] = c);
+const main = document.getElementById('main');
+const catBar = document.getElementById('catBar');
+const resultLine = document.getElementById('resultLine');
+const emptyState = document.getElementById('emptyState');
+const emptyTitle = document.getElementById('emptyTitle');
+const emptyText = document.getElementById('emptyText');
+const searchInput = document.getElementById('searchInput');
+const clearBtn = document.getElementById('clearBtn');
+const suggestBox = document.getElementById('suggestBox');
+const toast = document.getElementById('toast');
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let activeCat = 'all', query = '', favOnly = false, hotFirst = false, listView = false;
+const favs = new Set();
+let toastTimer = null;
+
+function toBn(n){ return String(n).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[d]); }
+function domainOf(url){ try{ return new URL(url).hostname.replace('www.',''); }catch(e){ return url; } }
+function norm(s){ return (s||'').toLowerCase(); }
+function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function highlight(text){
+  const safe = esc(text);
+  if(!query) return safe;
+  const q = query.trim().split(/\s+/)[0];
+  if(!q) return safe;
+  const idx = safe.toLowerCase().indexOf(q.toLowerCase());
+  if(idx < 0) return safe;
+  return safe.slice(0,idx) + '<mark>' + safe.slice(idx, idx+q.length) + '</mark>' + safe.slice(idx+q.length);
+}
+function showToast(msg){
+  toast.textContent = msg; toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+
+/* ---------- counters ---------- */
+function animateCount(el, target){
+  if(reduced){ el.textContent = toBn(target) + 'টি'; return; }
+  const t0 = performance.now(), dur = 900;
+  function step(t){
+    const p = Math.min(1, (t - t0) / dur);
+    el.textContent = toBn(Math.round(target * (1 - Math.pow(1 - p, 3)))) + 'টি';
+    if(p < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+function updateFavStats(){
+  document.getElementById('favCount').textContent = toBn(favs.size);
+  const el = document.getElementById('favStat');
+  el.textContent = toBn(favs.size) + 'টি'; el.dataset.count = favs.size;
+}
+
+/* ---------- matching / render ---------- */
+function matches(link){
+  if(favOnly && !favs.has(link.url)) return false;
+  if(activeCat !== 'all' && link.cat !== activeCat) return false;
+  if(!query) return true;
+  const hay = norm(link.title + ' ' + link.desc + ' ' + (link.keywords||'') + ' ' + domainOf(link.url) + ' ' + catById[link.cat].name);
+  return norm(query).split(/\s+/).every(w => hay.includes(w));
+}
+
+function renderCats(){
+  const all = [{id:'all', name:'সব সেবা', icon:'🗂️'}, ...CATEGORIES];
+  catBar.innerHTML = all.map(c => {
+    const n = c.id === 'all' ? LINKS.length : LINKS.filter(l => l.cat === c.id).length;
+    return `<button class="cat-btn ${activeCat===c.id?'active':''}" data-cat="${c.id}" role="tab" aria-selected="${activeCat===c.id}"><span class="c-ic" aria-hidden="true">${c.icon}</span>${c.name}<span class="n">${toBn(n)}</span></button>`;
+  }).join('');
+  catBar.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    activeCat = b.dataset.cat; renderCats(); render();
+    document.querySelector('.toolbar').scrollIntoView({behavior: reduced ? 'auto' : 'smooth', block:'start'});
+  }));
+}
+
+function cardHTML(l){
+  const cat = catById[l.cat];
+  const faved = favs.has(l.url);
+  return `<article class="card" style="--acc:${cat.color}">
+    <div class="card-main">
+      <span class="card-cat" style="color:${cat.color};border-color:color-mix(in srgb, ${cat.color} 35%, transparent);background:color-mix(in srgb, ${cat.color} 10%, transparent)">${cat.icon} ${cat.name}</span>
+      <div class="card-top"><h3><a href="${l.url}" target="_blank" rel="noopener noreferrer">${highlight(l.title)}</a></h3></div>
+      ${l.hot ? '<span class="badge">★ সবচেয়ে বেশি ব্যবহৃত</span>' : ''}
+      ${l.tag ? `<span class="badge badge-tag">${l.tag}</span>` : ''}
+      <p>${highlight(l.desc)}</p>
+      <span class="domain">${domainOf(l.url)}</span>
+    </div>
+    <div class="card-actions">
+      <a class="open-btn" href="${l.url}" target="_blank" rel="noopener noreferrer">সেবাটি খুলুন <span class="arr">↗</span></a>
+      <button class="icon-btn" data-copy="${l.url}" aria-label="লিংক কপি করুন — ${esc(l.title)}" title="লিংক কপি">⧉</button>
+      <button class="icon-btn ${faved?'faved':''}" data-fav="${l.url}" aria-label="প্রিয়তে রাখুন — ${esc(l.title)}" aria-pressed="${faved}" title="প্রিয়">${faved?'♥':'♡'}</button>
+    </div>
+  </article>`;
+}
+
+function bindCardActions(){
+  main.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const url = b.dataset.copy;
+    try{ await navigator.clipboard.writeText(url); showToast('✓ লিংক কপি হয়েছে'); }
+    catch(e){
+      const ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('✓ লিংক কপি হয়েছে'); }catch(_){ showToast('কপি হয়নি — লিংক: ' + url); }
+      ta.remove();
+    }
+  }));
+  main.querySelectorAll('[data-fav]').forEach(b => b.addEventListener('click', () => {
+    const url = b.dataset.fav;
+    if(favs.has(url)){ favs.delete(url); showToast('প্রিয় তালিকা থেকে সরানো হয়েছে'); }
+    else{ favs.add(url); showToast('♥ প্রিয় তালিকায় যোগ হয়েছে'); }
+    updateFavStats(); render();
+  }));
+}
+
+function render(){
+  let visible = LINKS.filter(matches);
+  if(hotFirst) visible = [...visible].sort((a,b) => (b.hot?1:0) - (a.hot?1:0));
+  const filtering = query || activeCat !== 'all' || favOnly;
+  resultLine.innerHTML = filtering
+    ? `<b>${toBn(visible.length)}টি</b> সেবা পাওয়া গেছে`
+    : `মোট <b>${toBn(LINKS.length)}টি</b> লিংক`;
+
+  let html = '';
+  CATEGORIES.forEach(cat => {
+    const items = visible.filter(l => l.cat === cat.id);
+    if(!items.length) return;
+    html += `<section class="section" id="sec-${cat.id}">
+      <div class="section-head">
+        <div class="sec-icon" style="background:${cat.color}">${cat.icon}</div>
+        <div><h2>${cat.name}</h2><p>${cat.desc}</p></div>
+        <div class="count">${toBn(items.length)}টি লিংক</div>
+      </div>
+      <div class="grid ${listView?'list':''}">${items.map(cardHTML).join('')}</div>
+    </section>`;
+  });
+  main.innerHTML = html;
+  bindCardActions();
+
+  if(visible.length === 0){
+    if(favOnly && favs.size === 0 && !query){
+      emptyTitle.textContent = 'এখনো কোনো প্রিয় সেবা নেই';
+      emptyText.textContent = 'যেকোনো কার্ডের ♡ বোতামে ট্যাপ করলেই সেবাটি এখানে প্রিয় হিসেবে জমা হবে।';
+    } else {
+      emptyTitle.textContent = 'কোনো সেবা পাওয়া যায়নি';
+      emptyText.textContent = 'অন্য শব্দ দিয়ে খুঁজুন — যেমন “পাসপোর্ট”, “জমি”, “চাকরি” বা “বিল”।';
+    }
+  }
+  emptyState.classList.toggle('show', visible.length === 0);
+}
+
+/* ---------- suggestions ---------- */
+let sugItems = [], sugIndex = -1;
+function renderSuggest(){
+  const q = searchInput.value.trim();
+  if(q.length < 2){ suggestBox.classList.remove('show'); searchInput.setAttribute('aria-expanded','false'); return; }
+  const words = norm(q).split(/\s+/);
+  sugItems = LINKS.filter(l => {
+    const hay = norm(l.title + ' ' + (l.keywords||'') + ' ' + domainOf(l.url));
+    return words.every(w => hay.includes(w));
+  }).slice(0,6);
+  if(!sugItems.length){ suggestBox.classList.remove('show'); searchInput.setAttribute('aria-expanded','false'); return; }
+  sugIndex = -1;
+  suggestBox.innerHTML = sugItems.map((l,i) =>
+    `<button type="button" role="option" data-i="${i}"><span>${catById[l.cat].icon}</span><span>${esc(l.title)}</span><span class="s-cat">${catById[l.cat].name}</span></button>`
+  ).join('');
+  suggestBox.classList.add('show'); searchInput.setAttribute('aria-expanded','true');
+  suggestBox.querySelectorAll('button').forEach(b => b.addEventListener('mousedown', e => {
+    e.preventDefault();
+    pickSuggest(parseInt(b.dataset.i,10));
+  }));
+}
+function pickSuggest(i){
+  const l = sugItems[i]; if(!l) return;
+  searchInput.value = l.title; query = l.title;
+  activeCat = 'all'; favOnly = false; syncToggles();
+  suggestBox.classList.remove('show');
+  renderCats(); render();
+}
+searchInput.addEventListener('keydown', e => {
+  const btns = suggestBox.querySelectorAll('button');
+  if(e.key === 'ArrowDown' || e.key === 'ArrowUp'){
+    if(!sugItems.length) return;
+    e.preventDefault();
+    sugIndex = e.key === 'ArrowDown' ? Math.min(sugIndex + 1, sugItems.length - 1) : Math.max(sugIndex - 1, 0);
+    btns.forEach((b,i) => b.classList.toggle('active', i === sugIndex));
+  } else if(e.key === 'Enter' && sugIndex >= 0){
+    e.preventDefault(); pickSuggest(sugIndex);
+  } else if(e.key === 'Escape'){
+    searchInput.value = ''; query = ''; clearBtn.classList.remove('show');
+    suggestBox.classList.remove('show'); render();
+  }
+});
+document.addEventListener('click', e => { if(!e.target.closest('.search-zone')) suggestBox.classList.remove('show'); });
+document.addEventListener('keydown', e => {
+  if(e.key === '/' && document.activeElement !== searchInput && !/INPUT|TEXTAREA/.test(document.activeElement.tagName)){
+    e.preventDefault(); searchInput.focus(); window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'});
+  }
+});
+
+/* ---------- search wiring ---------- */
+document.getElementById('searchForm').addEventListener('submit', e => {
+  e.preventDefault();
+  query = searchInput.value.trim();
+  suggestBox.classList.remove('show');
+  render();
+  document.querySelector('.toolbar').scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+});
+searchInput.addEventListener('input', () => {
+  query = searchInput.value.trim();
+  clearBtn.classList.toggle('show', !!query);
+  renderSuggest(); render();
+});
+searchInput.addEventListener('focus', renderSuggest);
+clearBtn.addEventListener('click', () => {
+  searchInput.value = ''; query = ''; clearBtn.classList.remove('show');
+  suggestBox.classList.remove('show'); render(); searchInput.focus();
+});
+document.querySelectorAll('.quick button').forEach(b => b.addEventListener('click', () => {
+  searchInput.value = b.dataset.q; query = b.dataset.q;
+  activeCat = 'all'; favOnly = false; syncToggles();
+  clearBtn.classList.add('show');
+  renderCats(); render();
+  document.querySelector('.toolbar').scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+}));
+
+/* ---------- toggles ---------- */
+const favToggle = document.getElementById('favToggle');
+const hotToggle = document.getElementById('hotToggle');
+const viewToggle = document.getElementById('viewToggle');
+function syncToggles(){
+  favToggle.classList.toggle('on', favOnly); favToggle.setAttribute('aria-pressed', favOnly);
+  hotToggle.classList.toggle('on', hotFirst); hotToggle.setAttribute('aria-pressed', hotFirst);
+  viewToggle.classList.toggle('on', listView); viewToggle.setAttribute('aria-pressed', listView);
+  viewToggle.textContent = listView ? '▦ গ্রিড ভিউ' : '☰ লিস্ট ভিউ';
+}
+favToggle.addEventListener('click', () => { favOnly = !favOnly; syncToggles(); render(); });
+hotToggle.addEventListener('click', () => { hotFirst = !hotFirst; syncToggles(); render(); });
+viewToggle.addEventListener('click', () => { listView = !listView; syncToggles(); render(); });
+document.getElementById('resetBtn').addEventListener('click', () => {
+  query = ''; searchInput.value = ''; activeCat = 'all'; favOnly = false;
+  clearBtn.classList.remove('show'); syncToggles(); renderCats(); render();
+});
+
+/* ---------- spotlight ---------- */
+const SPOT_URLS = ["https://services.nidw.gov.bd/","https://bdris.gov.bd/","https://www.epassport.gov.bd/","https://eporcha.gov.bd/","https://etaxnbr.gov.bd/","https://www.educationboardresults.gov.bd/"];
+const hotLinks = SPOT_URLS.map(u => LINKS.find(l => l.url === u)).filter(Boolean);
+const spotBody = document.getElementById('spotBody');
+const spotDots = document.getElementById('spotDots');
+let spotIdx = 0, spotTimer = null;
+spotBody.innerHTML = hotLinks.map((l,i) =>
+  `<div class="spot-item ${i===0?'on':''}"><h3>${esc(l.title)}</h3><p>${esc(l.desc)}</p><a href="${l.url}" target="_blank" rel="noopener noreferrer">এখনই যান <span>↗</span></a></div>`
+).join('');
+spotDots.innerHTML = hotLinks.map((_,i) => `<button data-i="${i}" class="${i===0?'on':''}" aria-label="সেবা ${toBn(i+1)}"></button>`).join('');
+function goSpot(i){
+  spotIdx = (i + hotLinks.length) % hotLinks.length;
+  spotBody.querySelectorAll('.spot-item').forEach((el,j) => el.classList.toggle('on', j === spotIdx));
+  spotDots.querySelectorAll('button').forEach((el,j) => el.classList.toggle('on', j === spotIdx));
+}
+function spotAuto(){ clearInterval(spotTimer); if(!reduced) spotTimer = setInterval(() => goSpot(spotIdx + 1), 4500); }
+document.getElementById('spotNext').addEventListener('click', () => { goSpot(spotIdx + 1); spotAuto(); });
+document.getElementById('spotPrev').addEventListener('click', () => { goSpot(spotIdx - 1); spotAuto(); });
+spotDots.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { goSpot(parseInt(b.dataset.i,10)); spotAuto(); }));
+const spotBox = document.getElementById('spotBox');
+spotBox.addEventListener('mouseenter', () => clearInterval(spotTimer));
+spotBox.addEventListener('mouseleave', spotAuto);
+spotBox.addEventListener('focusin', () => clearInterval(spotTimer));
+spotBox.addEventListener('focusout', spotAuto);
+spotAuto();
+
+/* ---------- scroll: progress + to-top ---------- */
+const progress = document.getElementById('progress');
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  progress.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+  toTop.classList.toggle('show', h.scrollTop > 600);
+}, {passive:true});
+toTop.addEventListener('click', () => window.scrollTo({top:0, behavior: reduced ? 'auto' : 'smooth'}));
+
+/* ---------- init ---------- */
+renderCats();
+render();
+syncToggles();
+updateFavStats();
+animateCount(document.getElementById('totalCount'), LINKS.length);
+animateCount(document.getElementById('catCount'), CATEGORIES.length);
+document.getElementById('favStat').textContent = '০টি';
+</script>
+
+<script>
+/* ---------- PWA: service worker + install banner ---------- */
+(function(){
+  'use strict';
+
+  /* Service worker রেজিস্টার — অফলাইন ক্যাশ + Chrome-এর ইনস্টল শর্ত */
+  if('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')){
+    window.addEventListener('load', function(){
+      /* রুটের sw.js আগে — তাতেই পুরো সাইট স্কোপে পড়ে। রুটে না পেলে assets-এরটি
+         রুট স্কোপে রেজিস্টার করার চেষ্টা, তাতেও না হলে ডিফল্ট স্কোপে। */
+      navigator.serviceWorker.register('sw.js').catch(function(){
+        return navigator.serviceWorker.register('assets/sw.js', {scope: './'});
+      }).catch(function(){
+        return navigator.serviceWorker.register('assets/sw.js');
+      }).catch(function(){ /* পুরনো ব্রাউজারে নীরবে এড়িয়ে যান */ });
+    });
+  }
+
+  var banner = document.getElementById('installBanner');
+  var installBtn = document.getElementById('installBtn');
+  var laterBtn = document.getElementById('installLater');
+  if(!banner || !installBtn || !laterBtn) return;
+
+  var DISMISS_KEY = 'seba-install-dismissed';
+  var HIDE_DAYS = 7; /* "পরে" চাপলে এতদিন ব্যানার দেখাবে না */
+  var deferredPrompt = null;
+  var bannerShown = false;
+
+  function isStandalone(){
+    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches)
+        || (window.matchMedia && window.matchMedia('(display-mode: fullscreen)').matches)
+        || window.navigator.standalone === true;
+  }
+  function dismissedRecently(store){
+    try{
+      var t = parseInt(store.getItem(DISMISS_KEY) || '0', 10);
+      return t > 0 && (Date.now() - t) < HIDE_DAYS * 24 * 60 * 60 * 1000;
+    }catch(e){ return false; }
+  }
+  function rememberDismissal(){
+    var now = String(Date.now());
+    try{ localStorage.setItem(DISMISS_KEY, now); }catch(e){}
+    try{ sessionStorage.setItem(DISMISS_KEY, now); }catch(e){}
+  }
+  function wasDismissed(){
+    var ls = null, ss = null;
+    try{ ls = localStorage; }catch(e){}
+    try{ ss = sessionStorage; }catch(e){}
+    return (ls && dismissedRecently(ls)) || (ss && dismissedRecently(ss));
+  }
+  function showBanner(){
+    if(bannerShown || isStandalone() || wasDismissed()) return;
+    bannerShown = true;
+    banner.classList.add('show');
+  }
+  function hideBanner(){
+    banner.classList.remove('show');
+  }
+
+  /* Chrome-এর আসল ইনস্টল প্রম্পট ধরে রাখুন */
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    deferredPrompt = e;
+    setTimeout(showBanner, 1200);
+  });
+
+  /* ইনস্টল হয়ে গেলে ব্যানার চিরদিনের জন্য লুকান */
+  window.addEventListener('appinstalled', function(){
+    deferredPrompt = null;
+    hideBanner();
+    rememberDismissal();
+    showToast('✓ অ্যাপ ইনস্টল হয়েছে — হোম স্ক্রিন থেকে খুলুন');
+  });
+
+  installBtn.addEventListener('click', function(){
+    if(deferredPrompt){
+      /* Chrome-এর BeforeInstallPromptEvent-এর নিজস্ব মেথড — window-এর dialog নয় */
+      var showNativeInstall = deferredPrompt['prompt'].bind(deferredPrompt);
+      showNativeInstall();
+      deferredPrompt.userChoice.then(function(choice){
+        deferredPrompt = null;
+        hideBanner();
+        if(choice && choice.outcome === 'accepted'){
+          rememberDismissal();
+        } else {
+          rememberDismissal(); /* না করলেও কিছুদিন আর বিরক্ত নয় */
+        }
+      }).catch(function(){ hideBanner(); });
+    } else {
+      /* যেসব ব্রাউজারে সরাসরি প্রম্পট আসে না (যেমন iPhone Safari) — মেনু থেকে ইনস্টলের পথ দেখান */
+      hideBanner();
+      rememberDismissal();
+      showToast('ব্রাউজারের মেনু (⋮ বা শেয়ার ⤴) থেকে “Add to Home screen / হোম স্ক্রিনে যোগ করুন” চাপুন');
+    }
+  });
+
+  laterBtn.addEventListener('click', function(){
+    hideBanner();
+    rememberDismissal();
+  });
+
+  /* Chrome প্রম্পট না দিলেও (যেমন Safari) কয়েক সেকেন্ড পর একবার নোটিসটি দেখান —
+     তবে ইনস্টল করা থাকলে বা সম্প্রতি "পরে" চাপা থাকলে কখনোই নয় */
+  setTimeout(function(){
+    if(!deferredPrompt) showBanner();
+  }, 6000);
+})();
+</script>
+</body>
+</html>
